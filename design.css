@@ -1,0 +1,160 @@
+/*  General Body Styling */
+body {
+  background-color: #f5f5dc; /* Soft beige */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Navigation Bar Styling */
+nav {
+  background-color: #333;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #f5f5dc;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding: 5px 0;
+  position: relative;
+}
+
+nav ul li a:hover {
+  color: #00bfff;
+}
+
+nav ul li a::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #00bfff;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* Main Container Styling */
+.db .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 15px;
+}
+
+/* Header Section */
+#head {
+  padding: 40px 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+#head h1 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+#head h5 {
+  font-size: 18px;
+  color: #666;
+}
+
+#head img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/*  Carousel Section */
+#mid {
+  margin-bottom: 30px;
+}
+
+.carousel-inner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/*  Footer Section */
+#foot {
+  padding: 30px 20px;
+  background-color: #eee;
+  border-radius: 10px;
+}
+
+#foot h3 {
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+#foot p {
+  font-size: 16px;
+  color: #555;
+}
+
+#foot img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/*  CEO Image Card Style */
+#foot .image-card {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 50% / 30%;
+  background-image: url('./image/bg1.jpg');
+  background-size: cover;
+  background-position: center;
+  margin: 20px auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/*  Button Section */
+#btn {
+  font-family: 'Courier New', Courier, monospace;
+  color: #ff4500;
+  background: none;
+  border: 2px solid #ff4500;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#btn:hover {
+  background-color: #ff4500;
+  color: white;
+}
